@@ -1,0 +1,8 @@
+pandas
+numpy
+mlxtend
+pyfpgrowth
+matplotlib
+networkx
+Flask
+python-dateutil
